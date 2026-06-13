@@ -1,0 +1,8 @@
+[template]
+cargo_generate_version = ">=0.22"
+
+[placeholders.license]
+type = "string"
+prompt = "SPDX license identifier (https://spdx.org/licenses/)"
+default = "MIT"
+ 
